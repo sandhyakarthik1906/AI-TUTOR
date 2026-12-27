@@ -1,0 +1,262 @@
+.dashboard-nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px;
+  margin-bottom: 30px;
+  background: var(--card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.dashboard-nav a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.dashboard-nav a:hover {
+  color: var(--primary);
+}
+.dashboard {
+  min-height: 100vh;
+  background: var(--bg);
+  padding: 30px;
+  color: var(--text);
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  color: var(--heading);
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: var(--text);
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.stat-card {
+  background: var(--card);
+  color: var(--text);
+  padding: 22px;
+  width: 190px;
+  text-align: center;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+}
+  
+
+
+.stat-card h3 {
+  margin: 0 0 10px;
+  color: var(--text);
+}
+
+.stat-card p {
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.courses {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.courses h2 {
+  margin-bottom: 20px;
+  color: var(--heading);
+}
+
+.course-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.course-buttons button {
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.course-buttons button {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-buttons button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.certification-link {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.certification-link button {
+  padding: 14px 25px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.certification-link button:hover {
+  opacity: 0.85;
+}
+.quick-actions {
+  max-width: 800px;
+  margin: 40px auto 20px;
+  text-align: center;
+}
+
+.quick-actions h2 {
+  color: var(--heading);
+  margin-bottom: 20px;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.action-buttons button {
+  padding: 13px 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.action-buttons button:hover {
+  background: var(--primary);
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 20px 12px;
+  }
+
+  .dashboard-nav {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .dashboard-nav a {
+    font-size: 13px;
+  }
+
+  .stats {
+    gap: 12px;
+  }
+
+  .stat-card {
+    width: 150px;
+  }
+
+  .course-buttons {
+    gap: 10px;
+  }
+
+  .course-buttons button {
+    padding: 12px 18px;
+  }
+
+  .action-buttons {
+    gap: 10px;
+  }
+}
+.overall-progress {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 25px;
+  background: var(--card);
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.overall-progress h2 {
+  color: var(--heading);
+  margin-bottom: 15px;
+}
+
+.overall-progress p {
+  color: var(--text);
+  font-size: 16px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 14px;
+  background: var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 15px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.dashboard-nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+  padding: 15px;
+  background: var(--card);
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-nav a {
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.dashboard-nav a:hover {
+  background: var(--primary);
+  color: white;
+}

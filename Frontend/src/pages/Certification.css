@@ -1,0 +1,162 @@
+.certification-page {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.certification-page h1 {
+  color: var(--heading);
+  margin-bottom: 10px;
+}
+
+.certification-page > p {
+  color: var(--text);
+  margin-bottom: 30px;
+}
+
+.certificate-card {
+  max-width: 750px;
+  margin: auto;
+  padding: 45px 35px;
+  background: var(--card);
+  border: 3px solid var(--primary);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.certificate-card h2 {
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.certificate-card h3 {
+  color: var(--heading);
+  font-size: 30px;
+  margin: 20px 0;
+}
+
+.certificate-card p {
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.certificate-card button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.certificate-card button:hover {
+  opacity: 0.85;
+}
+.certificate-preview {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.certificate-template {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}
+.download-certificate-button {
+  display: block;
+  margin: 25px auto 0;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 10px;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.download-certificate-button:hover {
+  opacity: 0.85;
+}
+.certificate-student-name {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
+  margin: 0;
+  text-align: center;
+  color: #1f3a5f;
+  font-size: 32px;
+  font-weight: bold;
+}
+.certificate-name {
+  position: absolute;
+  top: 56.5%;
+  left: 52%;
+  width: 40%;
+  margin: 0;
+  color: #1f3a5f;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: left;
+}
+.certificate-course {
+  position: absolute;
+  top: 62%;
+  left: 52%;
+  width: 40%;
+  margin: 0;
+  color: #1f3a5f;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+}
+.certificate-date {
+  position: absolute;
+  top: 67.5%;
+  left: 52%;
+  width: 40%;
+  margin: 0;
+  color: #1f3a5f;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+} 
+.certificate-score {
+  position: absolute;
+  top: 73.5%;
+  left: 52%;
+  width: 40%;
+  margin: 0;
+  color: #1f3a5f;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+}
+.certificate-final-date {
+  position: absolute;
+  top: 85.5%;
+  left: 27%;
+  width: 40%;
+  margin: 0;
+  color: #1f3a5f;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+}
